@@ -7,11 +7,11 @@ On 5 May 2023 our dog Emma joined the family. My mom walks her in the mornings a
 ## Data
 
 - **Apple Health export from my iPhone** (since September 2020)
-  - Headphone audio levels (dBA, with start and end time and the headphone model). I used AirPods and switched to AirPods Max a few months ago. Both are Apple headphones, so the levels are measured, not estimated.
+  - Headphone audio levels (dBA, with start and end time).
   - Step count, used to find my evening walks with Emma.
 - **Emma's timeline**: her arrival date (5 May 2023) and her age, used to split the data into puppy, young and adult phases.
 - **My vacation dates**: periods after May 2023 when I was away and Emma was not with me.
-- **Sabancı University academic calendar** : to mark exam weeks, when I usually skip the evening walk.
+- **Sabancı University academic calendar** (optional): to mark exam weeks, when I usually skip the evening walk.
 
 **Finding Emma walks:** I almost never walk between 18:00 and 23:00 unless I am walking Emma. So a continuous walk of at least 8 minutes in that window counts as an Emma walk, and headphone records that overlap it count as walk listening.
 
@@ -45,5 +45,4 @@ The raw Health export is private and is not in this repo. Only evening-level sum
 
 - Walks are inferred from phone steps, so some may be mislabeled.
 - Vacations also change my routine, not only Emma's presence.
-- Switching to AirPods Max may change my volume on its own; I will repeat the tests on the AirPods-only period.
 - This is one person's observational data, so results show associations, not proof.
