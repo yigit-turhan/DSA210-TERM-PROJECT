@@ -31,4 +31,3 @@ The raw export is private and is not in this repo. Only evening-level summaries 
 - Label evenings with Emma's age phase and vacations
 - Exploratory analysis and visualizations
 - Hypothesis tests (paired t-test, Welch t-test, ANOVA)
-- A simple ML model to predict how loud and how long I listen in an evening
