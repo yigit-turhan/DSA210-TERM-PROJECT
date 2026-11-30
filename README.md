@@ -1,4 +1,4 @@
-# Emma and My Headphones
+# How Did Emma Change My Headphone Habits?
 
 **DSA210 term project, Sabancı University, Fall 2026.**
 
@@ -19,10 +19,21 @@ The raw export is private and is not in this repo. Only evening-level summaries 
 
 ## Hypotheses
 
-1. I listen louder while walking Emma than during the rest of the day.
-2. Emma changed how long I listen to music in the evenings.
-3. My evenings on vacation without Emma are different from evenings at home with her.
-4. Our walks got longer as Emma grew up.
+1. **I listen louder while walking Emma than during the rest of the day.**
+   - H0: My headphone audio level during Emma walks is the same as during the rest of the day.
+   - H1: My headphone audio level during Emma walks is higher than during the rest of the day.
+
+2. **Emma changed how long I listen to music in the evenings.**
+   - H0: My evening listening time is the same before Emma (Sep 2022 to May 2023) and after.
+   - H1: My evening listening time is different after Emma.
+
+3. **My evenings on vacation without Emma are different from evenings at home with her.**
+   - H0: My evening listening on vacation is the same as at home with Emma.
+   - H1: My evening listening on vacation is different from at home with Emma.
+
+4. **Our walks got longer as Emma grew up.**
+   - H0: Walk length is the same in Emma's puppy, young and adult phases.
+   - H1: Walk length is different in at least one phase.
 
 ## Plan
 
