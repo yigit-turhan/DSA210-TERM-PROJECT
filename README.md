@@ -9,7 +9,7 @@ I started investing with the Midas app in February 2026. Since then I have bough
 - **My Midas transaction history** (since February 2026): the date, stock, buy or sell, and amount of each trade, plus dividends. It has 46 trades in 19 different stocks and ETFs.
 - **Daily closing prices** of the stocks I traded, and of the BIST 100 and S&P 500 indexes. These are public and only used for comparison.
 
-The main data is my own trades. My raw transaction history and the amounts I invested are private and are not in this repo. Only percentages will be uploaded.
+The main data is my own trades. The amounts I invested are private and are not in this repo. I only share a censored version of my trades, where the size of each trade is shown as a percentage.
 
 ## Hypotheses
 
